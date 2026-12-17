@@ -1,0 +1,58 @@
+
+
+{% extends "base.html" %}
+
+{% block title %}Home - SkinCare Advisor{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div>
+        <p class="small-title">WELCOME TO SKINCARE ADVISOR</p>
+
+        <h1>Discover Your Natural Beauty</h1>
+
+        <p>
+            Understand your skin and discover
+            the right daily skincare routine.
+        </p>
+
+        <a href="/quiz" class="btn">Start Skin Quiz</a>
+    </div>
+
+    <div class="hero-circle">
+        <span>Healthy<br>Beautiful<br>Skin</span>
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Skin Analysis</h3>
+            <p>Discover your estimated skin type.</p>
+            <a href="/quiz">Start Now</a>
+        </div>
+
+        <div class="card">
+            <h3>Skincare Tips</h3>
+            <p>Learn simple daily skincare habits.</p>
+            <a href="/tips">Read Tips</a>
+        </div>
+
+        <div class="card">
+            <h3>Products Guide</h3>
+            <p>Explore skincare product categories.</p>
+            <a href="/products">Explore</a>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

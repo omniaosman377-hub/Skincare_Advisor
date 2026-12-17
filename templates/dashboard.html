@@ -1,0 +1,73 @@
+
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+
+<section class="section">
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="stat-box">
+        <h2>{{ total }}</h2>
+        <p>Total Registered Users</p>
+    </div>
+
+    <form method="GET" action="/dashboard" class="search-form">
+
+        <input type="text" name="search"
+               value="{{ search }}"
+               placeholder="Search by name or skin type">
+
+        <button class="btn">Search</button>
+
+    </form>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>Name</th>
+                <th>Skin Type</th>
+                <th>Date</th>
+                <th>Details</th>
+                <th>Delete</th>
+            </tr>
+
+            {% for user in users %}
+
+            <tr>
+
+                <td>{{ user.name }}</td>
+
+                <td>{{ user.skin_type }}</td>
+
+                <td>{{ user.date }}</td>
+
+                <td>
+                    <a href="/user/{{ user.id }}">View</a>
+                </td>
+
+                <td>
+                    <form method="POST"
+                          action="/delete/{{ user.id }}"
+                          onsubmit="return confirm('Delete this user?')">
+
+                        <button class="delete-btn">Delete</button>
+
+                    </form>
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+</section>
+
+{% endblock %}

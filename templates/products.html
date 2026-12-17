@@ -1,0 +1,47 @@
+
+{% extends "base.html" %}
+
+{% block title %}Products{% endblock %}
+
+{% block content %}
+
+<section class="section">
+
+    <h1>Skincare Products Guide</h1>
+
+    <div class="filter-links">
+        <a href="/products">All</a>
+        <a href="/products?category=oily">Oily</a>
+        <a href="/products?category=dry">Dry</a>
+        <a href="/products?category=combination">Combination</a>
+        <a href="/products?category=normal">Normal</a>
+    </div>
+
+    <div class="cards">
+
+        {% for product in products %}
+
+        <div class="card">
+
+            <div class="product-icon">✿</div>
+
+            <h3>{{ product.name }}</h3>
+
+            <p>{{ product.category }}</p>
+
+            <p>{{ product.description }}</p>
+
+            <small>
+                Suitable for:
+                {{ product.skin_types | join(", ") }}
+            </small>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,36 @@
+
+{% extends "base.html" %}
+
+{% block title %}User Details{% endblock %}
+
+{% block content %}
+
+<section class="form-box">
+
+    <h1>User Details</h1>
+
+    <h2>{{ user.name }}</h2>
+
+    <p>Skin Type: {{ user.skin_type }}</p>
+
+    <p>Oiliness: {{ user.oiliness }}</p>
+
+    <p>Skin Tightness: {{ user.tightness }}</p>
+
+    <p>Sensitivity: {{ user.sensitivity }}</p>
+
+    <p>Date: {{ user.date }}</p>
+
+    <h3>Suggested Routine</h3>
+
+    <ul>
+        {% for item in user.routine %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/dashboard" class="btn">Back to Dashboard</a>
+
+</section>
+
+{% endblock %}

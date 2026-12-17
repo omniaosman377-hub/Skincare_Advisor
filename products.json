@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 1,
+        "name": "Gentle Foaming Cleanser",
+        "category": "Cleanser",
+        "description": "A gentle cleanser for oily skin.",
+        "skin_types": ["oily", "combination"]
+    },
+    {
+        "id": 2,
+        "name": "Hydrating Cleanser",
+        "category": "Cleanser",
+        "description": "A gentle cleanser for dry skin.",
+        "skin_types": ["dry"]
+    },
+    {
+        "id": 3,
+        "name": "Lightweight Moisturizer",
+        "category": "Moisturizer",
+        "description": "A lightweight daily moisturizer.",
+        "skin_types": ["oily", "combination", "normal"]
+    },
+    {
+        "id": 4,
+        "name": "Rich Moisturizer",
+        "category": "Moisturizer",
+        "description": "A hydrating moisturizer for dry skin.",
+        "skin_types": ["dry"]
+    },
+    {
+        "id": 5,
+        "name": "Sunscreen SPF 30+",
+        "category": "Sunscreen",
+        "description": "Broad spectrum daily sun protection.",
+        "skin_types": ["all"]
+    }
+]

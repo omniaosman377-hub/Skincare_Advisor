@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "omnia",
+        "oiliness": "oily",
+        "tightness": "no",
+        "sensitivity": "yes",
+        "skin_type": "Oily Skin",
+        "routine": [
+            "Gentle Foaming Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:23:56"
+    },
+    {
+        "id": 2,
+        "name": "heba",
+        "oiliness": "oily",
+        "tightness": "no",
+        "sensitivity": "no",
+        "skin_type": "Oily Skin",
+        "routine": [
+            "Gentle Foaming Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:24:16"
+    },
+    {
+        "id": 3,
+        "name": "sara",
+        "oiliness": "combination",
+        "tightness": "yes",
+        "sensitivity": "no",
+        "skin_type": "Combination Skin",
+        "routine": [
+            "Balanced Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:24:31"
+    },
+    {
+        "id": 4,
+        "name": "basmala",
+        "oiliness": "normal",
+        "tightness": "no",
+        "sensitivity": "no",
+        "skin_type": "Normal Skin",
+        "routine": [
+            "Gentle Cleanser",
+            "Daily Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:24:46"
+    },
+    {
+        "id": 5,
+        "name": "huda",
+        "oiliness": "combination",
+        "tightness": "no",
+        "sensitivity": "yes",
+        "skin_type": "Combination Skin",
+        "routine": [
+            "Balanced Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:25:13"
+    },
+    {
+        "id": 6,
+        "name": "mahi",
+        "oiliness": "normal",
+        "tightness": "yes",
+        "sensitivity": "no",
+        "skin_type": "Dry Skin",
+        "routine": [
+            "Hydrating Cleanser",
+            "Rich Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:25:40"
+    },
+    {
+        "id": 7,
+        "name": "menna",
+        "oiliness": "combination",
+        "tightness": "no",
+        "sensitivity": "yes",
+        "skin_type": "Combination Skin",
+        "routine": [
+            "Balanced Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:25:55"
+    },
+    {
+        "id": 8,
+        "name": "habiba",
+        "oiliness": "combination",
+        "tightness": "yes",
+        "sensitivity": "yes",
+        "skin_type": "Combination Skin",
+        "routine": [
+            "Balanced Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:26:20"
+    },
+    {
+        "id": 9,
+        "name": "eman",
+        "oiliness": "oily",
+        "tightness": "no",
+        "sensitivity": "yes",
+        "skin_type": "Oily Skin",
+        "routine": [
+            "Gentle Foaming Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 16:26:32"
+    },
+    {
+        "id": 10,
+        "name": "maha",
+        "oiliness": "oily",
+        "tightness": "no",
+        "sensitivity": "yes",
+        "skin_type": "Oily Skin",
+        "routine": [
+            "Gentle Foaming Cleanser",
+            "Lightweight Moisturizer",
+            "SPF 30+ Sunscreen"
+        ],
+        "date": "2026-12-16 21:07:31"
+    }
+]

@@ -1,0 +1,45 @@
+
+{% extends "base.html" %}
+
+{% block title %}Skin Quiz{% endblock %}
+
+{% block content %}
+
+<section class="form-box">
+
+    <h1>Discover Your Skin Type</h1>
+
+    <p>Answer the following questions.</p>
+
+    <form method="POST" action="/quiz">
+
+        <label>Your Name</label>
+        <input type="text" name="name" required>
+
+        <h3>1. How does your skin feel?</h3>
+
+        <label><input type="radio" name="oiliness" value="oily" required> Oily</label>
+
+        <label><input type="radio" name="oiliness" value="combination"> Combination</label>
+
+        <label><input type="radio" name="oiliness" value="normal"> Normal</label>
+
+        <h3>2. Does your skin feel tight after washing?</h3>
+
+        <label><input type="radio" name="tightness" value="yes" required> Yes</label>
+
+        <label><input type="radio" name="tightness" value="no"> No</label>
+
+        <h3>3. Is your skin easily irritated?</h3>
+
+        <label><input type="radio" name="sensitivity" value="yes" required> Yes</label>
+
+        <label><input type="radio" name="sensitivity" value="no"> No</label>
+
+        <button type="submit" class="btn">Analyze My Skin</button>
+
+    </form>
+
+</section>
+
+{% endblock %}

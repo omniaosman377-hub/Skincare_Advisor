@@ -1,0 +1,36 @@
+
+{% extends "base.html" %}
+
+{% block title %}Your Result{% endblock %}
+
+{% block content %}
+
+<section class="form-box result">
+
+    <h1>Hello, {{ user.name }}!</h1>
+
+    <h2>Your Estimated Skin Type</h2>
+
+    <div class="skin-type">
+        {{ user.skin_type }}
+    </div>
+
+    <h2>Your Suggested Routine</h2>
+
+    <ul>
+        {% for item in user.routine %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <p class="notice">
+        This is an educational estimate, not a medical diagnosis.
+    </p>
+
+    <a href="/products" class="btn">Explore Products</a>
+
+    <a href="/dashboard" class="btn">View Dashboard</a>
+
+</section>
+
+{% endblock %}
