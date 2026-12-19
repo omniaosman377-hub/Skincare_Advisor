@@ -3,12 +3,6 @@
 A beginner-friendly web application that helps users identify their skin type and discover suitable skincare tips and products.
 
 📌 About the Project
-
-
-##  screenshot
-## home pages
-
-![home page](screenshot/screenshot%202026-12-17%20145208.png)
 SkinCare Advisor is a web-based educational project designed to make skincare easier and more accessible. Users can take a skin type quiz, view their results, and explore skincare recommendations.
 
 ✨ Features
